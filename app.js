@@ -77,7 +77,7 @@ if (!window.petaKetepAktif) {
         });
 
 // 3. LOAD JALUR EVAKUASI (DATA SUDAH BERSIH KHUSUS DESA KETEP)
-    fetch('data/jalur_evakuasi_ketep_final1.geojson')
+    fetch('data/jalur_evakuasi_ketep_final.geojson')
         .then(r => r.json())
         .then(data => {
             if (!data.features) return;
