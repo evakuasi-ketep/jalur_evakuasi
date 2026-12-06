@@ -76,8 +76,8 @@ if (!window.petaKetepAktif) {
             }).addTo(map);
         });
 
-// 3. LOAD JALUR EVAKUASI (HANYA DI AREA DESA KETEP + WARNA BARU)
-    fetch('data/jalur_evakuasi.geojson')
+// 3. LOAD JALUR EVAKUASI (HANYA DI AREA DESA KETEP + WARNA MERAH)
+    fetch('data/jalur_evakuasi_ketep_final.geojson')
         .then(r => r.json())
         .then(data => {
             if (!data.features) return;
@@ -97,7 +97,7 @@ if (!window.petaKetepAktif) {
                     
                     if (validCoords.length >= 2) {
                         L.polyline(validCoords, {
-                            color: '#00e5ff', // Warna Cyan Terang (bisa diganti sesuai selera)
+                            color: '#ff1e1e', // Merah terang
                             weight: 5,
                             opacity: 0.95
                         }).addTo(map);
@@ -111,7 +111,7 @@ if (!window.petaKetepAktif) {
                         
                         if (validCoords.length >= 2) {
                             L.polyline(validCoords, {
-                                color: '#00e5ff', // Warna Cyan Terang (bisa diganti sesuai selera)
+                                color: '#ff1e1e', // Merah terang
                                 weight: 5,
                                 opacity: 0.95
                             }).addTo(map);
